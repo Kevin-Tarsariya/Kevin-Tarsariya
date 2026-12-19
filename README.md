@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="https://github.com/Kevin-Tarsariya/Kevin-Tarsariya/blob/main/Github%20Kevin%20Profile.png"/>
+  <a href="https://kevin-tarsariya-portfolio.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&duration=3000&pause=900&color=FF6B24&center=true&vCenter=true&width=1000&height=70&lines=Hi+%F0%9F%91%8B%2C+I%27m+Kevin+Tarsariya;I+build+MERN+%26+Next.js+applications;Turning+ideas+into+scalable+real-world+apps+%F0%9F%9A%80" alt="Typing animation" />
+  </a>
 </p>
 
-<h1 align="center">Hi 👋, I'm Kevin Tarsariya</h1>
-<h3 align="center">Full Stack & MERN Stack Developer | MCA (Cloud Computing) @ MIT-ADT University, Pune</h3>
+
+----
 
 <p align="center">
   <a href="https://kevin-tarsariya-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-kevin--tarsariya--portfolio.vercel.app-FF6B24?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-FF6B24?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://kevin-tarsariya-portfolio.vercel.app/resume/Kevin_Tarsariya_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-Download%20PDF-101010?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF6B24" alt="Resume" />
@@ -21,22 +23,41 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kevin-Tarsariya&label=Profile%20Views&color=FF6B24&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Kevin-Tarsariya&label=Profile%20Views&color=FF6B24&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/Kevin-Tarsariya?label=Stars&style=for-the-badge&logo=github&color=FF6B24" alt="Stars" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
 
-- 🎓 Pursuing **MCA in Cloud Computing** at **MIT-ADT University, Pune, Maharashtra, India**
-- 🔭 Building **Full Stack & MERN Stack** applications (**MongoDB, Express.js, React.js, Next.js, Node.js**)
-- 🌱 Currently exploring **Next.js, TypeScript, Cloud Infrastructure, and interactive 3D web experiences (Three.js)**
-- 👯 Open to collaborating on **full-stack web applications, SaaS tools, and open-source projects**
-- 💬 Ask me about **JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, and Tailwind CSS**
-- 📫 Reach me at **[kevintarsariya913@gmail.com](mailto:kevintarsariya913@gmail.com)**
-- ⚡ Fun fact: *I enjoy turning ideas into scalable, real-world web applications.* 🚀
+<!-- ========================= ABOUT ========================= -->
+## 👨‍💻 About Me
 
----
+<table>
+<tr>
+<td width="60%" valign="top">
+
+```js
+const kevin = {
+  name: "Kevin Tarsariya",
+  role: "Full Stack & MERN Stack Developer",
+  focus: ["Web Applications", "SaaS Tools", "Cloud Infrastructure"],
+  openTo: ["Full-stack projects", "Open-source collaboration"],
+  skills: ["JavaScript", "TypeScript", "React.js", "Next.js",
+           "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+  mission: "I enjoy turning ideas into scalable, real-world web applications 🚀"
+};
+```
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=700&color=36BCF7&center=true&vCenter=true&width=300&height=120&lines=%3E+npm+run+dev;%3E+building+something+cool...;%3E+deploying+to+Vercel+%E2%9C%A8;%3E+shipping+code+daily+%F0%9F%9A%80" alt="Terminal" />
+
+</td>
+</tr>
+</table>
+
 
 ### 🚀 Featured Projects
 
@@ -51,50 +72,68 @@
 
 ---
 
-### 🛠️ Tech Stack & Tools
+<!-- ========================= TECH STACK ========================= -->
+## 🛠️ Tech Stack & Tools
 
-<p align="left">
-  <strong>Frontend:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,bootstrap,threejs" alt="Frontend stack" />
-</p>
+<div align="center">
 
-<p align="left">
-  <strong>Backend & Databases:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite,python,c,cpp,dotnet" alt="Backend and Databases" />
-</p>
+**🎨 Frontend**
 
-<p align="left">
-  <strong>Tools & Platforms:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode" alt="Tools and Platforms" />
-</p>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,bootstrap,threejs&perline=10" alt="Frontend stack" /></a>
+
+**⚙️ Backend & Databases**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite,python,c,cpp,dotnet&perline=9" alt="Backend and Databases" /></a>
+
+**🧰 Tools & Platforms**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&perline=5" alt="Tools and Platforms" /></a>
+
+</div>
 
 ---
 
-### 📊 GitHub Stats
+<!-- ========================= STATS ========================= -->
+## 📊 GitHub Stats
+
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kevin-Tarsariya&theme=onedark&no-frame=true&row=1&margin-w=10" alt="GitHub Trophies" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kevin-Tarsariya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kevin-Tarsariya&show_icons=true&theme=tokyonight&hide_border=true" alt="Kevin Tarsariya GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin-Tarsariya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin-Tarsariya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kevin-Tarsariya&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+
 ---
+
+<!-- ========================= CONNECT ========================= -->
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/Kevin-Tarsariya" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Kevin--Tarsariya-181717?style=flat-square&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Kevin--Tarsariya-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/kevin-tarsariya/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-kevin--tarsariya-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-kevin--tarsariya-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="https://kevin-tarsariya-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-Portfolio-FF6B24?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio Website" />
+    <img src="https://img.shields.io/badge/Website-Portfolio-FF6B24?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" />
   </a>
+  <a href="mailto:kevintarsariya913@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=FF6B24&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!+%E2%9C%A8;Let's+build+something+amazing+together+%F0%9F%9A%80" alt="Footer typing" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer" width="100%" />
 </p>
